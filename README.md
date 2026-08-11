@@ -38,44 +38,6 @@ I am a developer and creator operating at the intersection of **Software Develop
 
 <br/>
 
-## ✦ Featured Projects
-
-| Project | Description | Stack |
-| :--- | :--- | :--- |
-| **Fabula Desktop** | A standalone desktop app designed to help writers organize lore, characters, and plot points with local storage mechanics. | `React`, `Tailwind`, `Framer Motion` |
-| **Visual Identity** | Automation workflows, graphic design, and video editing solutions tailored for modern digital presence and marketing. | `Design`, `Automation`, `Video` |
-
-<br/>
-
-## ✦ Metrics & Activity
-
-<div align="center">
-  
-  <a href="https://github.com/mrfiliperoberto">
-    <img src="https://github-readme-stats.vercel.app/api?username=mrfiliperoberto&show_icons=true&hide_border=true&bg_color=00000000&text_color=c9d1d9&icon_color=58a6ff&title_color=58a6ff&include_all_commits=true" alt="GitHub Stats" width="48%" />
-  </a>
-  <a href="https://github.com/mrfiliperoberto">
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mrfiliperoberto&layout=compact&hide_border=true&bg_color=00000000&text_color=c9d1d9&title_color=58a6ff" alt="Top Languages" width="48%" />
-  </a>
-
-  <br/>
-
-  <a href="https://github.com/mrfiliperoberto">
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=mrfiliperoberto&bg_color=00000000&color=c9d1d9&line=58a6ff&point=58a6ff&area=true&hide_border=true" alt="Activity Graph" width="100%" />
-  </a>
-
-  <br/>
-  
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mrfiliperoberto/mrfiliperoberto/output/github-contribution-grid-snake-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mrfiliperoberto/mrfiliperoberto/output/github-contribution-grid-snake.svg">
-    <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/mrfiliperoberto/mrfiliperoberto/output/github-contribution-grid-snake-dark.svg" width="100%">
-  </picture>
-
-</div>
-
-<br/>
-
 ## ✦ Let's Connect
 
 <div align="left">
