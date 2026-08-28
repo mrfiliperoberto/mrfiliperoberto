@@ -3,9 +3,7 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&duration=3000&pause=1000&color=2E8B57&center=true&vCenter=true&width=650&lines=Hi+there!;I'm+Filipe+Roberto;Welcome+to+my+profile!;Nice+to+meet+you!" alt="Typing SVG" />
 </a>
 <br/>
-<a href="mailto:eufiliperoberto@gmail.com"><img src="https://img.shields.io/badge/Email-eufiliperoberto%40gmail.com-1F4E5F?style=for-the-badge&logo=gmail&logoColor=white"/></a>
 <a href="https://github.com/mrfiliperoberto"><img src="https://img.shields.io/badge/GitHub-mrfiliperoberto-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
-<a href="https://www.linkedin.com/in/filiperobertofernandes/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
 <img src="https://img.shields.io/badge/Based%20in-Bahia%2C%20Brazil-2E8B57?style=for-the-badge&logo=googlemaps&logoColor=white"/>
 </div>
 
@@ -39,6 +37,6 @@ Technology is, at its core, about connecting with people. My foundation in Digit
 <div align="center">
 
 ### 💬 Let's Connect
-<a href="mailto:eufiliperoberto@gmail.com"><img src="https://img.shields.io/badge/-Email%20Me-1F4E5F?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+<a href="mailto:eufiliperoberto@gmail.com"><img src="https://img.shields.io/badge/Email-eufiliperoberto%40gmail.com-1F4E5F?style=for-the-badge&logo=gmail&logoColor=white"/></a>
 <a href="https://www.linkedin.com/in/filiperobertofernandes/"><img src="https://img.shields.io/badge/-Connect%20on%20LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
 </div>
