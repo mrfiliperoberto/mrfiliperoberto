@@ -1,5 +1,4 @@
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1F4E5F,100:2E8B57&height=200&section=header&text=Filipe%20Roberto&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Application%20Developer%20%7C%20Software%20Engineering%20%26%20UI%20Design&descAlignY=58&descSize=18&animation=fadeIn" width="100%"/>
 <a href="https://github.com/mrfiliperoberto">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&duration=3000&pause=1000&color=2E8B57&center=true&vCenter=true&width=650&lines=Hi+there!;I'm+Filipe+Roberto;Welcome+to+my+profile!;Nice+to+meet+you!" alt="Typing SVG" />
 </a>
