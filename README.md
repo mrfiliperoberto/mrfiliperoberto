@@ -10,7 +10,7 @@
 <br/>
 
 ### 🟢 About Me
-I am a self-taught, multidisciplinary developer based in Brazil, focused on building clean, functional, and user-centric software solutions. With advanced (C1–C2) English proficiency, my goal is to drive impact in an international remote environment.
+I am a self-taught, multidisciplinary developer based in Brazil, focused on building clean, functional, and user-centric software solutions. My goal is to drive impact in an international remote environment.
 
 ### 🟩 The Multidisciplinary Edge
 Technology is, at its core, about connecting with people. My foundation in Digital Marketing and frontline customer support taught me the art of empathy and effective communication—understanding exactly what users need before a single line of code is written. Now, pursuing an online postgraduate specialization (EAD) in Software Engineering, I transform these human-centric insights into functional reality. By weaving together user behavior, compelling design, and robust architecture, I build digital experiences that not only solve complex problems but truly resonate with the people who use them.
