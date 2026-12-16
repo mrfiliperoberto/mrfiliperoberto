@@ -11,15 +11,6 @@
 ### About
 I'm a self-taught, multidisciplinary developer from Brazil, open to international remote work. I build small, tested and reproducible projects in **Python** (data analysis, open bibliographic APIs) and **PHP/JavaScript** (web APIs and apps). My background is in digital marketing, customer support and English teaching, and I'm doing a postgraduate specialisation in Software Engineering.
 
-### Featured projects
-| Project | What it is | Stack |
-|---|---|---|
-| [scholarly-metadata-research](https://github.com/mrfiliperoberto/scholarly-metadata-research) | Two studies on open bibliographic data: open-science output in Brazil and Canada (OpenAlex), and a DOI metadata audit (OpenAlex vs Crossref). *Work in progress.* | Python, pandas, pytest |
-| [brasileirao-home-advantage](https://github.com/mrfiliperoberto/brasileirao-home-advantage) | Home advantage in Brazil's Série A across 5,319 matches (2013–2026), including the COVID-19 closed-doors period. | Python, pandas, Matplotlib, Jupyter |
-| [foco-hotel-desafio-api](https://github.com/mrfiliperoberto/foco-hotel-desafio-api) | REST API for rooms, availability and bookings, with XML import. | PHP, Laravel 13, MySQL, Docker |
-| [frances-tcf-portal](https://github.com/mrfiliperoberto/frances-tcf-portal) | Offline-first PWA for learning Canadian French and preparing for the TCF Canada exam. | React, Vite, IndexedDB |
-| [filipe-roberto-portfolio](https://github.com/mrfiliperoberto/filipe-roberto-portfolio) | Personal design and development portfolio ([live site](https://mrfiliperoberto.github.io/filipe-roberto-portfolio)). | Astro, TypeScript |
-
 ### Tech stack
 <div align="center">
 
